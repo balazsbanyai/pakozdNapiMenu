@@ -1,44 +1,48 @@
 {
-  "generatedAt": "2026-12-08T16:13:37.082Z",
+  "generatedAt": "2026-12-09T18:39:56.932Z",
   "model": "gemini-3.5-flash-lite",
   "restaurants": [
     {
       "id": "ingoko",
       "name": "Ingó Kö Étterem",
       "sourceUrl": "https://www.facebook.com/ingoko.etterem",
-      "weekOf": "2026-12-08",
+      "weekOf": "2026-12-07",
       "days": {
         "tuesday": {
           "items": [
             "Gombaleves",
-            "Mexikói pulykatokány, Bulgur",
-            "Harcsafilé Orly módra, Kukoricás rizs"
+            "Mexikói pulykatokány",
+            "Bulgur",
+            "Harcsafilé Orly módra",
+            "Kukoricás rizs"
           ],
           "price": "2.600 Ft",
-          "notes": "A menü = 1.950,- Ft leves nélkül"
+          "notes": "A/B menü"
         },
         "wednesday": {
           "items": [
             "Tojásleves",
-            "Sült csirkecomb, Hagymás tört burgonya",
-            "Sajttal töltött sertésborda, Hasábburgonya"
+            "Sült csirkecomb",
+            "Hagymás tört burgonya",
+            "Sajttal töltött sertésborda",
+            "Hasábburgonya"
           ],
           "price": "2.600 Ft",
-          "notes": "A menü = 1.950,- Ft leves nélkül"
+          "notes": "A/B menü"
         }
       },
       "standing": null,
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "Az Ingó Kö Étterem keddi és szerdai ebédmenüje gombalevesnel, tojáslevessel, pulykatokánnyal, harcsafilével és más fogásokkal.",
-      "fetchedAt": "2026-12-08T16:08:06.469Z",
+      "rawSummary": "Az Ingó Kö Étterem heti menüje keddre és szerdára.",
+      "fetchedAt": "2026-12-09T18:37:20.894Z",
       "parseStatus": "partial"
     },
     {
       "id": "beat",
       "name": "bEAT",
       "sourceUrl": "https://beat.hu/heti-menu/",
-      "weekOf": "2025-12-07 - 2025-12-11",
+      "weekOf": "2026-12-07 - 2026-12-11",
       "days": {
         "monday": {
           "items": [
@@ -46,7 +50,7 @@
             "Párizsi csirkemell burgonyával"
           ],
           "price": "2.090.-",
-          "notes": "Napi leves: 1.290.-, Napi 'A' menü: 2.090.-"
+          "notes": "Napi leves: 1.290.-, Napi A menü: 2.090.-"
         },
         "tuesday": {
           "items": [
@@ -54,7 +58,7 @@
             "Rántott camembert, rizzsel, áfonyával"
           ],
           "price": "2.090.-",
-          "notes": "Napi leves: 1.290.-, Napi 'A' menü: 2.090.-"
+          "notes": "Napi leves: 1.290.-, Napi A menü: 2.090.-"
         },
         "wednesday": {
           "items": [
@@ -62,7 +66,7 @@
             "Majonézes burgonya húsgolyóval"
           ],
           "price": "2.090.-",
-          "notes": "Napi leves: 1.290.-, Napi 'A' menü: 2.090.-"
+          "notes": "Napi leves: 1.290.-, Napi A menü: 2.090.-"
         },
         "thursday": {
           "items": [
@@ -70,7 +74,7 @@
             "Harcsapaprikás túrós csuszával"
           ],
           "price": "2.090.-",
-          "notes": "Napi leves: 1.290.-, Napi 'A' menü: 2.090.-"
+          "notes": "Napi leves: 1.290.-, Napi A menü: 2.090.-"
         },
         "friday": {
           "items": [
@@ -78,27 +82,27 @@
             "Aranygaluska vaníliasodóval"
           ],
           "price": "2.090.-",
-          "notes": "Napi leves: 1.290.-, Napi 'A' menü: 2.090.-"
+          "notes": "Napi leves: 1.290.-, Napi A menü: 2.090.-"
         }
       },
       "standing": {
-        "title": "Heti 'B' fix",
+        "title": "Heti 'B' Fix",
         "items": [
           "Zöldbabfőzelék, pörkölttel"
         ],
-        "notes": "2.090.-"
+        "notes": "Ár: 2.090.-"
       },
       "dailySpecial": null,
       "weekBoard": {
         "items": [
-          "Marha vadas tésztával",
-          "Pulled Beef Burger, hasábburgonyával"
+          "C Menü: Marha vadas tésztával (3.790.-)",
+          "D Menü: Pulled Beef Burger, hasábburgonyával (3.990.-)"
         ],
-        "price": "3.790.- / 3.990.-",
-        "notes": "'C' menü: 3.790.-, 'D' menü: 3.990.-"
+        "price": null,
+        "notes": "Az alap menü (napi leves + A vagy Heti Fix B menü) 3.380.- Ft. Napi menü leves helyett kérhető menü BEAT húsleves csészében 1390.- Ft-ért. Elvitel esetén tételenként 490.- Ft díjat számolunk fel."
       },
-      "rawSummary": "A bEAT étterem 50. heti menüje december 7-11. között naponta változó levesekkel és 'A' menükkel, valamint állandó 'B', 'C' és 'D' opciókkal várja a vendégeket.",
-      "fetchedAt": "2026-12-08T16:08:47.016Z",
+      "rawSummary": "A bEAT 50. heti menüje december 7-e és 11-e között. Tartalmaz napi leveseket, A menüket, heti fix B zöldbabfőzeléket pörkölttel, valamint C és D prémium menüajánlatokat.",
+      "fetchedAt": "2026-12-09T18:37:33.507Z",
       "parseStatus": "ok"
     },
     {
@@ -115,7 +119,7 @@
             "Rántott csirkemell, párolt rizzsel"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
+          "notes": "11:30 – 14:00"
         },
         "tuesday": {
           "items": [
@@ -125,7 +129,7 @@
             "Velencei aprópecsenye"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
+          "notes": "11:30 – 14:00"
         },
         "wednesday": {
           "items": [
@@ -135,17 +139,15 @@
             "Székelykáposzta"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
+          "notes": "11:30 – 14:00"
         },
         "thursday": {
           "items": [
-            "Húsleves tésztával és zöldségekkel",
-            "Cordon bleu, petrezselymes burgonyával",
-            "Jókai bableves",
-            "Mákos guba, vanília öntettel"
+            "A menü: Húsleves tésztával és zöldségekkel, Cordon bleu, petrezselymes burgonyával",
+            "B menü: Jókai bableves, Mákos guba, vanília öntettel"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
+          "notes": "11:30 – 14:00"
         },
         "friday": {
           "items": [
@@ -155,21 +157,21 @@
             "Vadas sertés szelet, spagettivel"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
+          "notes": "11:30 – 14:00"
         }
       },
       "standing": null,
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "A Bányató Vendéglő heti menüje december 7. és december 11. között érhető el 3100 Ft-os áron.",
-      "fetchedAt": "2026-12-08T16:09:13.662Z",
+      "rawSummary": "A Bányató Vendéglő heti menüje december 7 és december 11 között, ára 3100 Ft.",
+      "fetchedAt": "2026-12-09T18:37:57.073Z",
       "parseStatus": "ok"
     },
     {
       "id": "sigma67",
       "name": "67 Sigma",
       "sourceUrl": "https://67sigma.hu/heti-ebedmenu/",
-      "weekOf": "2025-12-01",
+      "weekOf": "2025-12-01 - 2025-12-04",
       "days": {},
       "standing": null,
       "dailySpecial": null,
@@ -186,16 +188,15 @@
         "price": null,
         "notes": "G – glutént tartalmaz, L – laktózt tartalmaz"
       },
-      "rawSummary": "A weekly lunch menu featuring soups, main courses, and desserts like Vitello tonato, Gnocchi, and Somlói galuska.",
-      "fetchedAt": "2026-12-08T16:09:34.463Z",
-      "parseStatus": "ok",
-      "error": "Refresh failed, showing cached menu. [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent: [503 Service Unavailable] This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      "rawSummary": "A weekly lunch menu featuring starters, soups, mains like gnocchi and stuffed cabbage, and desserts.",
+      "fetchedAt": "2026-12-09T18:38:25.539Z",
+      "parseStatus": "ok"
     },
     {
       "id": "pontpizza",
       "name": "Pont.pizza",
       "sourceUrl": "https://pontpizza.hu/heti-menu/",
-      "weekOf": "12.08-12.11",
+      "weekOf": "12.08-12.11.",
       "days": {
         "tuesday": {
           "items": [
@@ -203,7 +204,7 @@
             "gyros tál"
           ],
           "price": "2590.-",
-          "notes": "Leves: 590.-, Főétel: 1990.- / adag. + csomagolás"
+          "notes": null
         },
         "wednesday": {
           "items": [
@@ -211,7 +212,7 @@
             "füstölt sajttal és lilahagymával töltött karaj, rizs"
           ],
           "price": "2590.-",
-          "notes": "Leves: 590.-, Főétel: 1990.- / adag. + csomagolás"
+          "notes": null
         },
         "thursday": {
           "items": [
@@ -219,7 +220,7 @@
             "házi szilvás pite"
           ],
           "price": "2590.-",
-          "notes": "Leves: 590.-, Főétel: 1990.- / adag. + csomagolás"
+          "notes": null
         },
         "friday": {
           "items": [
@@ -227,7 +228,7 @@
             "brassói aprópecsenye, csemi ubi"
           ],
           "price": "2590.-",
-          "notes": "Leves: 590.-, Főétel: 1990.- / adag. + csomagolás"
+          "notes": null
         }
       },
       "standing": {
@@ -240,8 +241,8 @@
       },
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "A Pont.pizza heti menüje elérhető keddtől péntekig, valamint B menü is választható egész héten. Az árak: egyben 2590.-, leves 590.-, főétel 1990.-.",
-      "fetchedAt": "2026-12-08T16:12:14.726Z",
+      "rawSummary": "A Pont.pizza heti menüje elérhető keddtől péntekig, napi levekkel és főételekkel, valamint egész héten elérhető B menüvel.",
+      "fetchedAt": "2026-12-09T18:38:42.337Z",
       "parseStatus": "ok"
     },
     {
@@ -252,7 +253,7 @@
       "days": {
         "monday": {
           "items": [
-            "Zöldségleves",
+            "Leves: Zöldségleves",
             "A menü: Roston sült csirkemell erdei gyümölcsmártással és krokettel",
             "B menü: Párizsi bundában sült sertésborda jázmin rizzsel, Savanyúság"
           ],
@@ -261,7 +262,7 @@
         },
         "tuesday": {
           "items": [
-            "Lencseleves",
+            "Leves: Lencseleves",
             "A menü: Fokhagymás sült tarja párolt lilakáposztával és törtburgonyával",
             "B menü: Roston sült jércemell tejszínes-sonkás tésztával és reszelt sajttal"
           ],
@@ -270,7 +271,7 @@
         },
         "wednesday": {
           "items": [
-            "Újházy tyúkhúsleves",
+            "Leves: Újházy tyúkhúsleves",
             "A menü: Tökfőzelék sertéspörkölttel, Sütemény",
             "B menü: Rántott csirkemell jázmin rizzsel és friss salátával, Sütemény"
           ],
@@ -279,7 +280,7 @@
         },
         "thursday": {
           "items": [
-            "Zöldborsóleves",
+            "Leves: Zöldborsóleves",
             "A menü: Paprikás csirkecomb orsó tésztával, Savanyúság",
             "B menü: Rántott sajt majonézes kukoricával és hasábburgonyával"
           ],
@@ -288,7 +289,7 @@
         },
         "friday": {
           "items": [
-            "Jókai bableves",
+            "Leves: Jókai bableves",
             "A menü: Rántott sertésborda rizi-bizivel, Savanyúság"
           ],
           "price": "4050 Ft / adag",
@@ -300,23 +301,23 @@
         "items": [
           "Palacsinta 2 db (kakaós, lekváros ízben)",
           "Palacsinta 2 db (nutellás ízben)",
-          "Rántott szelet (csirkemell) hasábburgonyával, savanyúsággal (húslevessel)",
-          "Rántott sajt hasábburgonyával, tartármártással (húslevessel)",
-          "Fitness menü: Szuvidált csirkemell steak idény jellegű friss salátával (húslevessel vagy napi levessel)"
+          "Minden nap húslevessel választható rántott szelet (csirkemell) hasábburgonyával, savanyúsággal",
+          "Minden nap húslevessel választható rántott sajt hasábburgonyával, tartármártással",
+          "Minden nap húslevessel vagy napi levessel választható Fitness menü: Szuvidált csirkemell steak idény jellegű friss salátával"
         ],
-        "notes": "Palacsinta kakaós/lekváros 1100 Ft/adag, nutellás 1400 Ft/adag. Húslevessel választható rántott szelet vagy sajt 4250 Ft-ért. Fitness menü húslevessel vagy napi levessel 4400 Ft-ért."
+        "notes": "Palacsinta kakaós/lekváros: 1100 Ft/adag, nutellás: 1400 Ft/adag. Rántott szelet vagy rántott sajt húslevessel: 4250 Ft. Fitness menü húslevessel vagy napi levessel: 4400 Ft."
       },
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "A Kiskulacs Vendéglő 50. heti menüje elérhető hétfőtől péntekig, levesekkel és A/B menü opciókkal, valamint állandó palacsinta és napi húsleveses menüajánlatokkal.",
-      "fetchedAt": "2026-12-08T16:12:48.303Z",
+      "rawSummary": "A Kiskulacs Vendéglő 50. heti menüje hétfőtől péntekig kínál levest, valamint A és B menüt 4050 Ft-os áron (elvitelre 4250 Ft). Emellett palacsinták és mindennapi húsleveses opciók is állnak rendelkezésre.",
+      "fetchedAt": "2026-12-09T18:38:53.833Z",
       "parseStatus": "ok"
     },
     {
       "id": "littlebeat",
       "name": "Little bEAT",
       "sourceUrl": "https://littlebeat.hu/",
-      "weekOf": "2025-12-07",
+      "weekOf": "2026-12-07",
       "days": {
         "monday": {
           "items": [
@@ -325,7 +326,7 @@
             "Paradicsomos káposzta sült oldalassal"
           ],
           "price": "3380 Ft",
-          "notes": "Alap menü (napi leves + 'A' vagy 'B' menü): 3.380 Ft. Napi leves: 1.290 Ft, A/B menü: 2.090 Ft."
+          "notes": "Napi leves: 1290 Ft, A menü: 2090 Ft, B menü: 2090 Ft, Alap menü (leves + A/B): 3380 Ft"
         },
         "tuesday": {
           "items": [
@@ -334,7 +335,7 @@
             "Sokmagvas rántott halfilé, spenótos tört burgonyával"
           ],
           "price": "3380 Ft",
-          "notes": "Alap menü (napi leves + 'A' vagy 'B' menü): 3.380 Ft. Napi leves: 1.290 Ft, A/B menü: 2.090 Ft."
+          "notes": "Napi leves: 1290 Ft, A menü: 2090 Ft, B menü: 2090 Ft, Alap menü (leves + A/B): 3380 Ft"
         },
         "wednesday": {
           "items": [
@@ -343,82 +344,59 @@
             "Rizsfelfújt, erdeigyümölcs ragúval"
           ],
           "price": "3380 Ft",
-          "notes": "Alap menü (napi leves + 'A' vagy 'B' menü): 3.380 Ft. Napi leves: 1.290 Ft, A/B menü: 2.090 Ft."
+          "notes": "Napi leves: 1290 Ft, A menü: 2090 Ft, B menü: 2090 Ft, Alap menü (leves + A/B): 3380 Ft"
         },
         "thursday": {
           "items": [
             "Langyos forraltboros szilvakrémleves, mézeskalácsos crumble",
             "Burgundi sertésragú burgonya fánkkal",
-            "Sajtkrémes brokkolival sütött csirkemell, petrezselymes jázminrizzsel"
+            "Sajtkrémes brokkolival sütött csirkemell, petrezselymes jázminrizsel"
           ],
           "price": "3380 Ft",
-          "notes": "Alap menü (napi leves + 'A' vagy 'B' menü): 3.380 Ft. Napi leves: 1.290 Ft, A/B menü: 2.090 Ft."
+          "notes": "Napi leves: 1290 Ft, A menü: 2090 Ft, B menü: 2090 Ft, Alap menü (leves + A/B): 3380 Ft"
         },
         "friday": {
           "items": [
-            "TELTHÁZ"
+            "Teltház"
           ],
           "price": null,
-          "notes": "Pénteken teltház van."
+          "notes": "Teltház"
         }
       },
       "standing": null,
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "A Little bEAT étterem december 7. és 11. közötti ebédmenüje. Hétfőtől csütörtökig elérhetőek a napi levesek, valamint az 'A' és 'B' menük, míg pénteken teltház van. Az alap menü ára 3.380 Ft.",
-      "fetchedAt": "2026-12-08T16:13:16.694Z",
+      "rawSummary": "Little bEAT ebédmenü 2026. december 7-től 11-ig. Levesek, A és B menük elérhetők, pénteken teltház van.",
+      "fetchedAt": "2026-12-09T18:39:11.412Z",
       "parseStatus": "ok"
     },
     {
       "id": "placc",
       "name": "Placc Étterem",
       "sourceUrl": "https://www.facebook.com/placcetterem/",
-      "weekOf": "12.07.-12.11.",
-      "days": {
-        "tuesday": {
-          "items": [
-            "Gombakrémleves",
-            "Vadas sertésszelet gnocchival"
-          ],
-          "price": "3350 Ft",
-          "notes": "Napi menü"
-        },
-        "wednesday": {
-          "items": [
-            "Jókai bableves",
-            "Máglyarakás"
-          ],
-          "price": "3350 Ft",
-          "notes": "Napi menü"
-        },
-        "thursday": {
-          "items": [
-            "Tojásleves",
-            "Zöldborsófőzelék vagdalttal + süti"
-          ],
-          "price": "3350 Ft",
-          "notes": "Napi menü"
-        }
-      },
+      "weekOf": null,
+      "days": {},
       "standing": {
-        "title": "Heti mix & match (H–P)",
+        "title": "Karácsonyi menü",
         "items": [
-          "Leves: Húsleves lúdgége tésztával",
-          "Leves: Lencseleves",
-          "Leves: Tejfölös zöldbableves",
-          "Leves: Fokhagymakrémleves zsemlekockával",
-          "Főétel: Magvas bundában sült sertésborda pirított burgonyával, tartármártással",
-          "Főétel: Dubarry csirkemell rizibizivel",
-          "Főétel: Stroganoff csirkemell csíkok rizzsel",
-          "Főétel: Napóleon palacsinta",
-          "Heti desszert: Túrógombóc cukros tejföllel"
+          "Bajai halászlé gyufa tésztával - Pontypatkával: 3150.-",
+          "Bajai halászlé gyufa tésztával - Harcsafilével: 3400.-",
+          "Bajai halászlé gyufa tésztával + Belsőség: 400.-",
+          "Harcsapaprikás kapros juhtúrós galuskával: 4900.-",
+          "Rántott fogas grill zöldséggel és steakburgonyával: 5890.-",
+          "Kétszemélyes bőségtál (Baconba sült pulykamell füstölt sajttal töltve, cigánypecsenye, rántott csirkemell cornflakes bundában, natúr csirkemell paradicsommal sajttal sütve, rántott camembert sajt diós bundában áfonyalekvárral, steakburgonyával és rizibizivel): 12500.-",
+          "Négyszemélyes bőségtál (Magvas bundában sült rántott sertésborda, cigánypecsenye, póréhagymával füstölt sajttal töltött borda rántva, baconba sült pulykamell füstölt sajttal töltve, rántott sajt, petrezselymes burgonyával rizzsel és tartármártással): 23500.-",
+          "Kétszemélyes fitness tál (Natúr csirkemell, baconba göngyölt pulykamell füstölt sajttal töltve, csirkemell spenóttal sajttal töltve, füstölt sajtsteak görög salátával és steakburgonyával): 9790.-",
+          "Vegetáriánus tál (Rántott gombafejek juhtúróval töltve, rántott zöldségek, rizibizivel és tartármártással): 4840.-",
+          "Desszert: Somlói Galuska: 1990.-",
+          "Desszert: Mákos guba: 1990.-"
         ],
-        "notes": "Heti menü: 3200 Ft. Heti desszert: 650 Ft. Mix & match napok: H–K–SZ–CS–P"
+        "notes": "Előrendeléseiket a kapacitásunk erejéig tudjuk fogadni éttermünkben személyesen, amikor ellenértékét kérjük előre kifizetni! A rendeléseik átvételét éttermünkben 2026.12.24. 12:00 óráig tehetik meg. Telefonos elérhetőségünk: +36307791433"
       },
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "Placc heti menü (12.07.-12.11.): mix & match + napi specialok.",
-      "fetchedAt": "2026-12-08T16:13:37.038Z",
+      "rawSummary": "A Placc Étterem karácsonyi menüajánlata halételekkel, bőségtálakkal és desszertekkel előrendelésre.",
+      "fetchedAt": "2026-12-09T18:39:28.602Z",
       "parseStatus": "ok"
     }
   ]
