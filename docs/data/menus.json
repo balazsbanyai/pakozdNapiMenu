@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:27:32.509Z",
+  "generatedAt": "2026-12-18T11:00:51.034Z",
   "model": "gemini-3.5-flash-lite",
   "restaurants": [
     {
@@ -68,8 +68,9 @@
       "dailySpecial": null,
       "weekBoard": null,
       "rawSummary": "Az Ingó Kö Étterem 51. heti menüje december 14 és 18 között. Hétköznapokon A és B menü választható levessel vagy leves nélkül.",
-      "fetchedAt": "2026-12-17T11:23:27.256Z",
-      "parseStatus": "ok"
+      "fetchedAt": "2026-12-18T10:54:31.186Z",
+      "parseStatus": "ok",
+      "error": "Refresh failed, showing cached menu. [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent: [503 Service Unavailable] This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     },
     {
       "id": "beat",
@@ -111,10 +112,10 @@
         },
         "friday": {
           "items": [
-            "TELTHÁZ"
+            "Teltház"
           ],
           "price": null,
-          "notes": "Péntekre teltház"
+          "notes": "Pénteken teltház van."
         }
       },
       "standing": {
@@ -127,14 +128,14 @@
       "dailySpecial": null,
       "weekBoard": {
         "items": [
-          "Marha vadas tésztával ('C' menü)",
-          "Pulled Beef Burger, hasábburgonyával ('D' menü)"
+          "C Menü: Marha vadas tésztával",
+          "D Menü: Pulled Beef Burger, hasábburgonyával"
         ],
-        "price": "'C' menü: 3.790.-, 'D' menü: 3.990.-",
-        "notes": "Az alap menü (napi leves + 'A' vagy 'heti fix B' menü) 3.380.- Ft."
+        "price": "C Menü: 3.790.-, D Menü: 3.990.-",
+        "notes": "Az alap menü (napi leves + A vagy heti fix B menü) 3.380.- Ft."
       },
-      "rawSummary": "A bEAT étterem 50. heti menüje december 7. és 11. között. Hétfőtől csütörtökig napi levesek és 'A' menü ajánlatok érhetők el, pénteken teltház van. Heti fix 'B', valamint 'C' és 'D' menük is választhatók.",
-      "fetchedAt": "2026-12-17T11:23:42.367Z",
+      "rawSummary": "A bEAT étterem 50. heti menüje December 07 - 11. között érhető el. Hétfőtől csütörtökig napi levesek, 'A' menük, valamint heti 'B' fix, 'C' és 'D' menük szerepelnek a kínálatban. Pénteken teltház van.",
+      "fetchedAt": "2026-12-18T10:56:51.256Z",
       "parseStatus": "ok"
     },
     {
@@ -151,7 +152,7 @@
             "Rántott sertésborda, petrezselymes burgonyával"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
+          "notes": "11:30 – 14:00"
         },
         "tuesday": {
           "items": [
@@ -161,7 +162,7 @@
             "Gyros tál hasábburgonyával és salátával"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
+          "notes": "11:30 – 14:00"
         },
         "wednesday": {
           "items": [
@@ -171,17 +172,15 @@
             "Rántott trappista sajt, párolt rizzsel és tartármártással"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
+          "notes": "11:30 – 14:00"
         },
         "thursday": {
           "items": [
-            "Húsleves tésztával és zöldségekkel",
-            "Sajttal töltött sertésborda rántva, hasábburgonyával",
-            "Sertés gulyás",
-            "Aranygaluska, vanília öntettel"
+            "A menü: Húsleves tésztával és zöldségekkel, Sajttal töltött sertésborda rántva, hasábburgonyával",
+            "B menü: Sertés gulyás, Aranygaluska, vanília öntettel"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
+          "notes": "11:30 – 14:00"
         },
         "friday": {
           "items": [
@@ -191,14 +190,14 @@
             "Óvári sertés szelet, hasábburgonyával"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
+          "notes": "11:30 – 14:00"
         }
       },
       "standing": null,
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "A Bányató Vendéglő heti menüje december 14 és december 18 között érvényes, ára 3100 Ft.",
-      "fetchedAt": "2026-12-17T11:23:53.849Z",
+      "rawSummary": "A Bányató Vendéglő heti menüje december 14 és december 18 között, hétfőtől péntekig 11:30 és 14:00 között érhető el 3100 Ft-os áron.",
+      "fetchedAt": "2026-12-18T10:57:03.420Z",
       "parseStatus": "ok"
     },
     {
@@ -223,8 +222,9 @@
         "notes": "Allergén információ: G – glutént tartalmaz, L – laktózt tartalmaz"
       },
       "rawSummary": "A 67 Sigma heti ebédmenüje leveseket, főételeket és desszerteket tartalmaz december 15. és december 19. között.",
-      "fetchedAt": "2026-12-17T11:24:13.160Z",
-      "parseStatus": "ok"
+      "fetchedAt": "2026-12-18T10:58:14.930Z",
+      "parseStatus": "ok",
+      "error": "Refresh returned empty; showing cached menu."
     },
     {
       "id": "pontpizza",
@@ -237,46 +237,46 @@
             "májgombóc leves",
             "egészben sült csirkecomb, kukoricás rizs"
           ],
-          "price": "2590.-",
-          "notes": "Egyben: 2590.-, Leves: 590.-, Főétel: 1990.- / adag + csomagolás"
+          "price": null,
+          "notes": null
         },
         "wednesday": {
           "items": [
             "burgonyaleves",
             "bakonyi sertésszelet, orsó tészta"
           ],
-          "price": "2590.-",
-          "notes": "Egyben: 2590.-, Leves: 590.-, Főétel: 1990.- / adag + csomagolás"
+          "price": null,
+          "notes": null
         },
         "thursday": {
           "items": [
             "zöldborsókrémleves, levesgyöngy",
             "szezámmagos csirkemell rántva, burg.püré"
           ],
-          "price": "2590.-",
-          "notes": "Egyben: 2590.-, Leves: 590.-, Főétel: 1990.- / adag + csomagolás"
+          "price": null,
+          "notes": null
         },
         "friday": {
           "items": [
             "palóc leves",
             "aranygaluska, vanília sodó"
           ],
-          "price": "2590.-",
-          "notes": "Egyben: 2590.-, Leves: 590.-, Főétel: 1990.- / adag + csomagolás"
+          "price": null,
+          "notes": null
         }
       },
       "standing": {
-        "title": "B menü (egész héten, leves nélkül)",
+        "title": "B menü",
         "items": [
           "cordon bleu",
           "jázmin rizs, csemi ubi"
         ],
-        "notes": "Egész héten, leves nélkül"
+        "notes": "egész héten, leves nélkül"
       },
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "A Heti menü 12.15-12.18. között keddtől péntekig tartalmaz napi menüket leussal és főétellel, valamint egész héten elérhető B menüt.",
-      "fetchedAt": "2026-12-17T11:24:29.566Z",
+      "rawSummary": "A Pont.pizza heti menüje 12.15 és 12.18 között keddtől péntekig tartalmaz napi ajánlatokat, valamint egy egész héten elérhető B menüt is.",
+      "fetchedAt": "2026-12-18T10:58:24.655Z",
       "parseStatus": "ok"
     },
     {
@@ -345,14 +345,15 @@
       "dailySpecial": null,
       "weekBoard": null,
       "rawSummary": "A Kiskulacs Vendéglő 51. heti menüje elérhető hétfőtől péntekig, ára helyben 4050 Ft, elvitelre 4250 Ft. A kínálatban napi levesek, A és B menük, valamint állandó opciók találhatók.",
-      "fetchedAt": "2026-12-17T11:24:41.534Z",
-      "parseStatus": "ok"
+      "fetchedAt": "2026-12-18T10:58:55.409Z",
+      "parseStatus": "ok",
+      "error": "Refresh returned empty; showing cached menu."
     },
     {
       "id": "littlebeat",
       "name": "Little bEAT",
       "sourceUrl": "https://littlebeat.hu/",
-      "weekOf": "2023-12-14",
+      "weekOf": "2020-12-14",
       "days": {
         "monday": {
           "items": [
@@ -360,8 +361,8 @@
             "Mézes-mustáros csirkemell ragú, jázmin rizzsel",
             "Paradicsomos káposzta sült oldalassal"
           ],
-          "price": "3.380.- FT",
-          "notes": "Az alap menü: napi leves + \"A\" vagy \"B\" menü. Elvitel esetén tételenként 490.- Ft díjat számolunk fel."
+          "price": "3380.- FT",
+          "notes": "Alap menü: napi leves + \"A\" vagy \"B\" menü."
         },
         "tuesday": {
           "items": [
@@ -369,36 +370,36 @@
             "Házi morzsában sült csirkemell, jázminrizzsel és majonézes kukoricával",
             "Penne al'Arrabiata parmezánnal"
           ],
-          "price": "3.380.- FT",
-          "notes": "Az alap menü: napi leves + \"A\" vagy \"B\" menü. Elvitel esetén tételenként 490.- Ft díjat számolunk fel."
+          "price": "3380.- FT",
+          "notes": "Alap menü: napi leves + \"A\" vagy \"B\" menü."
         },
         "wednesday": {
           "items": [
             "TELTHÁZ"
           ],
           "price": null,
-          "notes": null
+          "notes": "Teltház"
         },
         "thursday": {
           "items": [
             "TELTHÁZ"
           ],
           "price": null,
-          "notes": null
+          "notes": "Teltház"
         },
         "friday": {
           "items": [
             "TELTHÁZ"
           ],
           "price": null,
-          "notes": null
+          "notes": "Teltház"
         }
       },
       "standing": null,
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "Little bEAT ebédmenü December 14-től 18-ig. Hétfőn és kedden normál kínálat szerepel, míg szerdától péntekig teltház van.",
-      "fetchedAt": "2026-12-17T11:25:01.623Z",
+      "rawSummary": "Little bEAT weekly lunch menu for December 14-18 showing daily soups and A/B menu options, with Wednesday to Friday marked as fully booked (Teltház).",
+      "fetchedAt": "2026-12-18T10:59:06.855Z",
       "parseStatus": "ok"
     },
     {
@@ -418,8 +419,9 @@
       "dailySpecial": null,
       "weekBoard": null,
       "rawSummary": "A Placc Étterem heti menüje 12.14-től 12.18-ig húslevessel és tejfölös gombalevessel.",
-      "fetchedAt": "2026-12-17T11:27:29.275Z",
-      "parseStatus": "partial"
+      "fetchedAt": "2026-12-18T10:59:43.816Z",
+      "parseStatus": "partial",
+      "error": "Refresh returned empty; showing cached menu."
     }
   ]
 }
