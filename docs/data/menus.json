@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:55:14.997Z",
+  "generatedAt": "2026-12-28T13:52:04.001Z",
   "model": "gemini-3.5-flash-lite",
   "restaurants": [
     {
@@ -37,8 +37,9 @@
       "dailySpecial": null,
       "weekBoard": null,
       "rawSummary": "Az Ingó Kö Étterem 52/2026-os heti menüje december 21-től 25-ig tartó időszakra, hétfőtől szerdáig részletezett levesekkel és főételekkel.",
-      "fetchedAt": "2026-12-25T11:53:34.219Z",
-      "parseStatus": "partial"
+      "fetchedAt": "2026-12-28T13:50:27.076Z",
+      "parseStatus": "partial",
+      "error": "Refresh returned empty; showing cached menu."
     },
     {
       "id": "beat",
@@ -51,32 +52,32 @@
             "Parajleves tojással",
             "Párizsi csirkemell burgonyával"
           ],
-          "price": "3380.- FT",
-          "notes": "Alap menü (napi leves + 'A' menü)"
+          "price": "2.090.-",
+          "notes": "Leves: 1.290.-"
         },
         "tuesday": {
           "items": [
             "Lebbencsleves",
             "Rántott camembert, rizzsel, áfonyával"
           ],
-          "price": "3380.- FT",
-          "notes": "Alap menü (napi leves + 'A' menü)"
+          "price": "2.090.-",
+          "notes": "Leves: 1.290.-"
         },
         "wednesday": {
           "items": [
             "Sütőtökleves",
             "Majonézes burgonya húsgolyóval"
           ],
-          "price": "3380.- FT",
-          "notes": "Alap menü (napi leves + 'A' menü)"
+          "price": "2.090.-",
+          "notes": "Leves: 1.290.-"
         },
         "thursday": {
           "items": [
             "Kelbimbóleves",
             "Harcsapaprikás túrós csuszával"
           ],
-          "price": "3380.- FT",
-          "notes": "Alap menü (napi leves + 'A' menü)"
+          "price": "2.090.-",
+          "notes": "Leves: 1.290.-"
         },
         "friday": {
           "items": [],
@@ -85,18 +86,23 @@
         }
       },
       "standing": {
-        "title": "Heti 'B' Fix & Egyéb menük",
+        "title": "Heti 'B' fix",
         "items": [
-          "Zöldbabfőzelék, pörkölttel",
+          "Zöldbabfőzelék, pörkölttel"
+        ],
+        "notes": "2.090.-"
+      },
+      "dailySpecial": null,
+      "weekBoard": {
+        "items": [
           "Marha vadas tésztával",
           "Pulled Beef Burger, hasábburgonyával"
         ],
-        "notes": "Heti 'B' Fix ára: 2.090.- Ft, 'C' Menü: 3.790.- Ft, 'D' Menü: 3.990.- Ft"
+        "price": null,
+        "notes": "'C' menü: 3.790.-, 'D' menü: 3.990.-"
       },
-      "dailySpecial": null,
-      "weekBoard": null,
-      "rawSummary": "A bEAT étterem 50. heti menüje (december 7-11.) napi levesekkel, A és B menükkel, valamint C és D menü ajánlatokkal.",
-      "fetchedAt": "2026-12-25T11:53:47.117Z",
+      "rawSummary": "A bEAT étterem 50. heti menüje december 7. és 11. között. Napi levesek és A menük Héttől Csütörtökig, Pénteken teltház. Fix heti B menü, valamint C és D menüajánlatok is elérhetők.",
+      "fetchedAt": "2026-12-28T13:50:41.893Z",
       "parseStatus": "ok"
     },
     {
@@ -112,7 +118,7 @@
             "Rántott sertésborda, petrezselymes burgonyával"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00"
+          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
         },
         "tuesday": {
           "items": [
@@ -121,7 +127,7 @@
             "Tepsis sertéstarja, vele sült burgonyával"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00"
+          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
         },
         "wednesday": {
           "items": [
@@ -130,14 +136,14 @@
             "Rántott halfilé, hagymás-, ecetes burgonyasalátával"
           ],
           "price": "3100Ft",
-          "notes": "11:30 – 14:00"
+          "notes": "11:30 – 14:00 illetve az elkészített ételmennyiségig"
         }
       },
       "standing": null,
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "A Bányató Vendéglő heti menüje december 21-től december 23-ig, ára 3100 Ft.",
-      "fetchedAt": "2026-12-25T11:53:58.927Z",
+      "rawSummary": "A Bányató Vendéglő heti menüje december 21-től december 23-ig húslevessel, brassóival, rántott sertésbordával, paradicsomlevessel, roston csirkemellel, tepsis sertéstarjával, gulyáslevessel, szilvás gombóccal és rántott halfilével. Az ár 3100 Ft.",
+      "fetchedAt": "2026-12-28T13:50:54.205Z",
       "parseStatus": "ok"
     },
     {
@@ -162,44 +168,52 @@
         "notes": "G – glutént tartalmaz, L – laktózt tartalmaz"
       },
       "rawSummary": "67 Sigma weekly lunch menu featuring soups, main courses, and desserts with prices and allergen information.",
-      "fetchedAt": "2026-12-25T11:54:15.534Z",
-      "parseStatus": "ok"
+      "fetchedAt": "2026-12-28T13:51:06.017Z",
+      "parseStatus": "ok",
+      "error": "Refresh returned empty; showing cached menu."
     },
     {
       "id": "pontpizza",
       "name": "Pont.pizza",
       "sourceUrl": "https://pontpizza.hu/heti-menu/",
-      "weekOf": "12.22-12.25.",
+      "weekOf": "12.28-12.30.",
       "days": {
+        "monday": {
+          "items": [
+            "hamis gulyásleves",
+            "mustáros flekken, steak burgonya"
+          ],
+          "price": "2590.-",
+          "notes": "Leves: 590.- · Főétel: 1990.- / adag. + csomagolás"
+        },
         "tuesday": {
           "items": [
-            "csontleves, cérnametélt",
-            "bolognai spagetti"
+            "hamis gulyásleves",
+            "rántott csirkemell, kukoricás rizs, tartár"
           ],
-          "price": null,
-          "notes": null
+          "price": "2590.-",
+          "notes": "Leves: 590.- · Főétel: 1990.- / adag. + csomagolás"
         },
         "wednesday": {
           "items": [
-            "paradicsomleves, betűtészta",
-            "cheddar sajttal töltött karaj, rizi-bizi"
+            "hamis gulyásleves",
+            "zöldbabfőzelék, sült debreceni"
           ],
-          "price": null,
-          "notes": null
+          "price": "2590.-",
+          "notes": "Leves: 590.- · Főétel: 1990.- / adag. + csomagolás"
         }
       },
       "standing": {
         "title": "B menü (egész héten, leves nélkül)",
         "items": [
-          "rántott sajt",
-          "hasábburgonya, tartár"
+          "töltött káposzta"
         ],
         "notes": null
       },
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "A Pont.pizza heti menüje december 22. és december 25. között. Kedden és szerdán kínálnak levest és főétlet, míg a B menü egész héten elérhető rántott sajttal.",
-      "fetchedAt": "2026-12-25T11:54:31.825Z",
+      "rawSummary": "A heti menü december 28. és 30. között változatos napi ajánlatokat kínál, mint a hamis gulyásleves mustáros flekkennel vagy rántott csirkemellel, valamint egész hetes B menüként töltött káposztát.",
+      "fetchedAt": "2026-12-28T13:51:17.148Z",
       "parseStatus": "ok"
     },
     {
@@ -253,14 +267,15 @@
       "dailySpecial": null,
       "weekBoard": null,
       "rawSummary": "A Kiskulacs Vendéglő 52. heti menüje 2026. december 21. és december 25. között. A hét elején hagyományos menüsor szerepel, míg az ünnepi napokra jókívánságok jutnak, kiegészülve állandó palacsinta és húsleveses opciókkal.",
-      "fetchedAt": "2026-12-25T11:54:42.391Z",
-      "parseStatus": "ok"
+      "fetchedAt": "2026-12-28T13:51:29.413Z",
+      "parseStatus": "ok",
+      "error": "Refresh returned empty; showing cached menu."
     },
     {
       "id": "littlebeat",
       "name": "Little bEAT",
       "sourceUrl": "https://littlebeat.hu/",
-      "weekOf": "2025-12-21",
+      "weekOf": "2021-12-21",
       "days": {
         "monday": {
           "items": [
@@ -268,7 +283,7 @@
             "Házi morzsában sült csirkemell, kukoricás rizzsel és amerikai káposztasalátával"
           ],
           "price": "3380.- FT",
-          "notes": "Alap menü (napi leves + \"A\" menü)"
+          "notes": "Az alap menü: napi leves + \"A\" vagy \"B\" menü."
         },
         "tuesday": {
           "items": [
@@ -276,7 +291,7 @@
             "Csirke Caprese korongburgonyával"
           ],
           "price": "3380.- FT",
-          "notes": "Alap menü (napi leves + \"A\" menü)"
+          "notes": "Az alap menü: napi leves + \"A\" vagy \"B\" menü."
         },
         "wednesday": {
           "items": [
@@ -284,28 +299,24 @@
             "Bolognai penne parmezánnal"
           ],
           "price": "3380.- FT",
-          "notes": "Alap menü (napi leves + \"A\" menü)"
+          "notes": "Az alap menü: napi leves + \"A\" vagy \"B\" menü."
         },
         "thursday": {
-          "items": [
-            "Kellemes Karácsonyi Ünnepeket kívánunk!"
-          ],
+          "items": [],
           "price": null,
-          "notes": "Zárva / Ünnep"
+          "notes": "Kellemes karácsonyi ünnepeket kívánunk!"
         },
         "friday": {
-          "items": [
-            "Kellemes Karácsonyi Ünnepeket kívánunk!"
-          ],
+          "items": [],
           "price": null,
-          "notes": "Zárva / Ünnep"
+          "notes": "Kellemes karácsonyi ünnepeket kívánunk!"
         }
       },
       "standing": null,
       "dailySpecial": null,
       "weekBoard": null,
-      "rawSummary": "A Little bEAT december 21-i heti menüje, csütörtökön és pénteken karácsonyi szünet miatt ünnepi zárva tartással.",
-      "fetchedAt": "2026-12-25T11:54:58.724Z",
+      "rawSummary": "A Little bEAT december 21-től 23-ig tartó ebédmenüje húslevessel, paradicsom-krémlevessel, tárkonyos csirkeragulevessel, valamint különféle főételekkel.",
+      "fetchedAt": "2026-12-28T13:51:43.294Z",
       "parseStatus": "ok"
     },
     {
@@ -339,8 +350,9 @@
       "dailySpecial": null,
       "weekBoard": null,
       "rawSummary": "Placc heti menü (12.21.-12.23.): mix & match + napi specialok.",
-      "fetchedAt": "2026-12-25T11:55:14.961Z",
-      "parseStatus": "partial"
+      "fetchedAt": "2026-12-28T13:52:00.855Z",
+      "parseStatus": "partial",
+      "error": "Refresh returned empty; showing cached menu."
     }
   ]
 }
